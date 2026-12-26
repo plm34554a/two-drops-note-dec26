@@ -10,8 +10,8 @@ from pathlib import Path
 
 NOTE = (
     "Dear Two-Drops: thanks for leaving enough to prove the pot wasn't "
-    "empty, but not enough to drink. Fresh pot's brewing — your conscience "
-    "gets first cup, if it refills next time. ☕"
+    "empty, but not enough to drink. Fresh pot's brewing. Next time, "
+    "refill it — or take the last drop and own it. ☕"
 )
 
 MAX_CHARS = 180
